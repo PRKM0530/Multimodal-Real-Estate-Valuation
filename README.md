@@ -65,7 +65,7 @@ Incorporating satellite imagery reduces prediction error by approximately **12%*
 ## Repository Structure
 
 ```
-Multimodal-Real-Estate-Valuation/
+Multimodal-Property-Valuation/
 ├── data_fetcher.py              # Downloads satellite images using Mapbox API
 ├── preprocessing.ipynb          # Data cleaning and feature engineering
 ├── model_training.ipynb         # Multimodal model training
