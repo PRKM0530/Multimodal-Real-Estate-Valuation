@@ -1,0 +1,9 @@
+tensorflow
+pandas
+numpy
+opencv-python
+scikit-learn
+matplotlib
+seaborn
+requests
+tqdm
