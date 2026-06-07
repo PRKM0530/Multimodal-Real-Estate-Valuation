@@ -1,22 +1,21 @@
-# --- 1. Files to ALWAYS Ignore (System stuff) ---
+# System files
 __pycache__/
 .ipynb_checkpoints/
 *.DS_Store
 Thumbs.db
 
-# --- 2. Heavy Data & Models (Too big for GitHub) ---
+# Large files not suitable for version control
 satellite_images/
 final_model.h5
 
-# --- 3. Generated Images (Since they are in your Report PDF) ---
+# Generated output images (included in the report PDF)
 *.png
 *.jpg
 *.jpeg
 
-# --- 4. Python Files You Want to HIDE ---
-# (Add the specific file names you want to exclude below)
+# Scripts excluded from the public repo
 generate_visuals.py
 
-# --- 5. Data Files (Exclude raw and processed data) ---
+# Data files
 *.xlsx
 *_processed.csv
